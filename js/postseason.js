@@ -21,11 +21,11 @@
 // supers and mcws. The format is locked into the season when the field is
 // announced.
 
-import { blankGame, DAY_ORDER } from './schedule.js?v=20261213134936';
-import { sameConf, records, rpi, rating, indexName, usesNpi, confStandings, conferences, isFinal, winnerOf, loserOf, isTie, resultFor, regularSeasonDone, regSeasonChamp, regSeasonChamps, quadrants, kpi, usesKpi } from './standings.js?v=20261213134936';
-import { generatePoll } from './polls.js?v=20261213134936';
-import { hashStr } from './util.js?v=20261213134936';
-import { resolveRef as cbResolve, condState as cbCond, bracketChampion as cbChampion, BYE as CB_BYE, refText as cbRefText } from './custom-bracket.js?v=20261213134936';
+import { blankGame, DAY_ORDER } from './schedule.js?v=20261213140454';
+import { sameConf, records, rpi, rating, indexName, usesNpi, confStandings, conferences, isFinal, winnerOf, loserOf, isTie, resultFor, regularSeasonDone, regSeasonChamp, regSeasonChamps, quadrants, kpi, usesKpi } from './standings.js?v=20261213140454';
+import { generatePoll } from './polls.js?v=20261213140454';
+import { hashStr } from './util.js?v=20261213140454';
+import { resolveRef as cbResolve, condState as cbCond, bracketChampion as cbChampion, BYE as CB_BYE, refText as cbRefText } from './custom-bracket.js?v=20261213140454';
 
 // ---------- tournament format ----------
 

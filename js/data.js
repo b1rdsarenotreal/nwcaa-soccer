@@ -17,10 +17,10 @@
 // estimates from their usual level (58–76), Delaware State 50. Minnesota
 // Duluth (Division II in real life) plays here at 58.
 
-import { DEFAULT_LOGOS } from './logo-import.js?v=20261213134936';
-import { foundingChanges, playsHere } from './founding.js?v=20261213134936';
+import { DEFAULT_LOGOS } from './logo-import.js?v=20261213140454';
+import { foundingChanges, playsHere } from './founding.js?v=20261213140454';
 // For the tests: the same module instance the app uses.
-export { setFounding } from './founding.js?v=20261213134936';
+export { setFounding } from './founding.js?v=20261213140454';
 
 export const START_YEAR = 2030;
 
