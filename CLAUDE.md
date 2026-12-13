@@ -106,8 +106,8 @@ here aren't ported there, or theirs here, unless the owner asks.
   banners and a numbers strip (`teamHero`) and schedule boxes (`ts2-*`: one
   regular-season box, conference logo on conference matches, a box per
   tournament, a venue column, the result opening the box score);
-  Postseason → Full bracket (`renderBoard`). Navy `--board`, gold `--optic`;
-  Oswald, Saira Condensed, Inter.
+  Postseason → Full bracket (`renderBoard`). It was navy and gold, Oswald,
+  Saira Condensed, Inter; now plum and coral in the NWCAA fonts.
 - On-screen text says "match", not "game".
 - Travel partners (`js/partners.js`, the owner's ask, Nov. 2026): in a
   conference of four or more, nearby schools travel as a pair (picked by
