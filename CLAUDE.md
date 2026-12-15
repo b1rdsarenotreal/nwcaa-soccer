@@ -109,6 +109,13 @@ here aren't ported there, or theirs here, unless the owner asks.
   tournament, a venue column, the result opening the box score);
   Postseason → Full bracket (`renderBoard`). It was navy and gold, Oswald,
   Saira Condensed, Inter; now plum and coral in the NWCAA fonts.
+- Match cards (`gameCard` in `js/ui.js`, design D, the same as NWCAA
+  Volleyball's, the owner's ask, Dec. 2026): a conference match's top strip is
+  filled with the conference's color, its logo and "<Name> Conference"; any
+  other match's strip is plain with the event; the status at the right.
+  Square team logos, the poll rank, and under each name the record
+  (`recordLine`: overall, then the conference record once conference play
+  has begun, ties as W-L-T); each period's score with the period's winner darker, and a modest final (shootout goals beside it).
 - On-screen text says "match", not "game".
 - Travel partners (`js/partners.js`, the owner's ask, Nov. 2026): in a
   conference of four or more, nearby schools travel as a pair (picked by
